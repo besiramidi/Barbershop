@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — Bes Barber</title>
+<meta name="description" content="Visit, call, or send a message to Bes Barber. Direct line (347) 615-8420."/>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Contact — Bes Barber"/>
+<meta property="og:description" content="Visit, call, or send a message to Bes Barber."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="stylesheet" href="dist/styles.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Inter:wght@400;700&amp;family=Playfair+Display:wght@700;900&amp;family=Montserrat:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glass-panel {
+            background: rgba(19, 19, 19, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(19, 19, 19, 0) 0%, rgba(19, 19, 19, 1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-900/90 backdrop-blur-md border-b border-white/5">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<a class="text-2xl font-black tracking-tight text-[#f0bd8b] uppercase font-headline" href="index.html">Bes Barber</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-neutral-400 hover:text-white transition-colors font-medium text-sm uppercase tracking-widest" href="index.html">Home</a>
+<a class="text-neutral-400 hover:text-white transition-colors font-medium text-sm uppercase tracking-widest" href="services.html">Services</a>
+<a class="text-neutral-400 hover:text-white transition-colors font-medium text-sm uppercase tracking-widest" href="portfolio.html">Portfolio</a>
+<a class="text-[#f0bd8b] border-b-2 border-[#f0bd8b] pb-1 font-medium text-sm uppercase tracking-widest" href="contact.html">Contact Us</a>
+</div>
+<a class="bg-primary text-on-primary-fixed px-6 py-2.5 text-xs font-bold tracking-widest rounded-DEFAULT hover:bg-[#f0bd8b] hover:text-black transition-all duration-300 active:scale-95 uppercase" href="#book">Book Appointment</a>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[409px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Interior of a luxury barbershop" class="w-full h-full object-cover" data-alt="Moody interior of a luxury barbershop with vintage leather chairs, dark wood panelling, and soft atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_JUqO4oEk93nUDHrVNzCC0-2YICgwhTiQHCLkxLUuFMnhuQER0C9bBFqtiIENPpSZ-z7YomF5vdxCT7bYlMzFn7TItmslWicmdmiD-nG8MdKYo-JZOSUlfblYEJGFAtbdRsJaEU7XwavXKw9X8y2fyfCEMsGp4bJY-9pgk3oB4mwPa9N5JEnJIJd77ptFQ2PrXP_bqt7ko5JcBIp_bR9DJpzFALMLf8JWjrTgMjOyyawIhzVsbCCujrcCRDvxaQLa4mXw1-fGcIxS"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-primary uppercase">Contact Us</h1>
+<p class="mt-4 font-label text-sm uppercase tracking-[0.3em] text-on-surface-variant">The Art of the Craft</p>
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="max-w-screen-2xl mx-auto px-6 py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Form & Call -->
+<div class="lg:col-span-7 space-y-12">
+<div class="bg-surface-container-low p-8 md:p-12">
+<h2 class="font-headline text-3xl font-bold tracking-tight uppercase text-on-surface mb-8">Send an Inquiry</h2>
+<form class="space-y-6" id="contact-form" novalidate>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline" for="cf-name">Full Name</label>
+<input id="cf-name" name="name" required class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary text-on-surface p-4 placeholder:text-neutral-600 transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline" for="cf-email">Email Address</label>
+<input id="cf-email" name="email" required class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary text-on-surface p-4 placeholder:text-neutral-600 transition-all" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline" for="cf-phone">Phone Number</label>
+<input id="cf-phone" name="phone" class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary text-on-surface p-4 placeholder:text-neutral-600 transition-all" placeholder="(555) 000-0000" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline" for="cf-reason">Reason for Contact</label>
+<select id="cf-reason" name="reason" class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary text-on-surface p-4 transition-all">
+<option>General Inquiry</option>
+<option>Special Booking</option>
+<option>Corporate Events</option>
+<option>Careers</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-[10px] uppercase tracking-widest text-outline" for="cf-message">Your Message</label>
+<textarea id="cf-message" name="message" required maxlength="5000" class="w-full bg-surface-container-highest border-none focus:ring-1 focus:ring-primary text-on-surface p-4 placeholder:text-neutral-600 transition-all" placeholder="How can we assist you?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary-fixed py-5 font-bold uppercase tracking-widest text-sm hover:brightness-110 active:scale-[0.98] transition-all disabled:opacity-50 disabled:cursor-not-allowed" type="submit">
+                                Send Message
+                            </button>
+<p id="cf-status" class="font-label text-xs uppercase tracking-widest hidden" role="status" aria-live="polite"></p>
+</form>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('cf-status');
+  var btn = form.querySelector('button[type=submit]');
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    status.classList.remove('hidden', 'text-error', 'text-primary');
+    status.textContent = 'Sending...';
+    status.classList.add('text-on-surface-variant');
+    btn.disabled = true;
+    var data = Object.fromEntries(new FormData(form).entries());
+    try {
+      var r = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      if (r.ok) {
+        status.textContent = 'Message sent. We will respond shortly.';
+        status.classList.remove('text-on-surface-variant');
+        status.classList.add('text-primary');
+        form.reset();
+      } else {
+        var j = await r.json().catch(function () { return {}; });
+        throw new Error(j.error || 'Send failed');
+      }
+    } catch (err) {
+      status.textContent = err.message || 'Something went wrong.';
+      status.classList.remove('text-on-surface-variant');
+      status.classList.add('text-error');
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+</div>
+<div class="flex flex-col md:flex-row gap-6">
+<a class="flex-1 bg-surface-container-high p-8 flex items-center gap-6 group hover:bg-surface-container-highest transition-all" href="tel:3476158420">
+<div class="w-12 h-12 rounded-full border border-primary/30 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">Direct Line</p>
+<p class="font-headline text-xl font-bold text-on-surface">(347) 615-8420</p>
+</div>
+</a>
+<div class="flex-1 bg-surface-container-high p-8 flex items-center justify-between">
+<div>
+<p class="font-label text-[10px] uppercase tracking-widest text-outline">Follow Us</p>
+<div class="flex gap-6 mt-2">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="instagram">brand_awareness</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="yelp">stars</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Location & Hours -->
+<div class="lg:col-span-5 space-y-12">
+<!-- Hours -->
+<div class="bg-primary-container p-8 md:p-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-9xl">schedule</span>
+</div>
+<h2 class="font-headline text-3xl font-bold tracking-tight uppercase text-primary mb-8">Business Hours</h2>
+<div class="space-y-4 font-body">
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase text-xs tracking-widest">Mon — Thu</span>
+<span class="text-primary font-bold">10:00 — 19:00</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase text-xs tracking-widest">Friday</span>
+<span class="text-on-surface italic font-medium">To Be Determined</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase text-xs tracking-widest">Saturday</span>
+<span class="text-error uppercase text-xs font-bold">Closed</span>
+</div>
+<div class="flex justify-between border-b border-white/5 pb-2">
+<span class="text-on-surface-variant uppercase text-xs tracking-widest">Sunday</span>
+<span class="text-primary font-bold">10:00 — 17:00</span>
+</div>
+</div>
+</div>
+<!-- Map -->
+<div class="bg-surface-container-low p-4 flex flex-col gap-4">
+<div class="h-[400px] w-full bg-surface-container-highest relative group">
+<img alt="Map location" class="w-full h-full object-cover grayscale opacity-50 contrast-125" data-alt="Minimalist dark themed map of Brooklyn New York showing the Prospect Heights neighborhood with custom gold pin" data-location="Brooklyn, New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGgn03EKAEJLQloiQcdn8rNUu1hVrWhM-tyhYZMXjbqBdigGUme9Pm3QrLsPCHwYFQNCFYVA2e_9hGeModEfht7Lz6QnEUpUa0nwYW5eWzZzQJw7OGvyI7d9jrpdMJhVn_NRKoOgIczT8NwDOIEDWHUxAjrooodb0PsiURDrqG6gRBKlpE65LNm-HbND-ZqnEXHDyaUv7bq0Iuv-ISprv4NGBeb7K0quwOusxLjE1z37k1RBl0K18aJ05eBrLOBaU2IE8m69lDDs6p"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary p-3 rounded-full animate-bounce shadow-2xl shadow-primary/50">
+<span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 glass-panel p-4 flex items-center justify-between">
+<span class="text-[10px] uppercase font-label tracking-widest text-outline/60 border-b border-outline/30 cursor-not-allowed line-through select-none" aria-disabled="true" title="Directions unavailable">Directions Unavailable</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#131313] w-full py-12 px-6 border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-screen-2xl mx-auto">
+<div class="text-lg font-bold text-[#f0bd8b] font-headline uppercase tracking-tight">Bes Barber</div>
+<div class="flex gap-8">
+<a class="text-neutral-500 hover:text-[#f0bd8b] transition-colors font-['Montserrat'] text-xs tracking-widest uppercase" href="#">Privacy Policy</a>
+<a class="text-neutral-500 hover:text-[#f0bd8b] transition-colors font-['Montserrat'] text-xs tracking-widest uppercase" href="#">Terms of Service</a>
+<a class="text-neutral-500 hover:text-[#f0bd8b] transition-colors font-['Montserrat'] text-xs tracking-widest uppercase" href="#">Careers</a>
+</div>
+<p class="text-neutral-500 font-['Montserrat'] text-xs tracking-widest uppercase">© 2024 Bes Barber. Precision &amp; Heritage.</p>
+</div>
+</footer>
+</body></html>
