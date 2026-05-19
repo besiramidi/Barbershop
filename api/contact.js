@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL || 'besiramidi0@gmail.com';
-  const from = process.env.CONTACT_FROM_EMAIL || 'Bes Barber <onboarding@resend.dev>';
+  const from = process.env.CONTACT_FROM_EMAIL || 'Best Barber <onboarding@resend.dev>';
   if (!apiKey) {
     return res.status(500).json({ error: 'Server not configured' });
   }
@@ -28,7 +28,7 @@ export default async function handler(req, res) {
       from,
       to: [to],
       reply_to: email,
-      subject: `[Bes Barber] ${reason || 'Inquiry'} — ${name}`,
+      subject: `[Best Barber] ${reason || 'Inquiry'} — ${name}`,
       text: `From: ${name} <${email}>\nPhone: ${phone || '-'}\nReason: ${reason || '-'}\n\n${message}`,
     }),
   });

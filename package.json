@@ -1,5 +1,5 @@
 {
-  "name": "bes-barber",
+  "name": "best-barber",
   "private": true,
   "version": "1.0.0",
   "scripts": {
@@ -9,6 +9,8 @@
   "devDependencies": {
     "@tailwindcss/container-queries": "^0.1.1",
     "@tailwindcss/forms": "^0.5.10",
-    "tailwindcss": "^3.4.17"
+    "@vercel/config": "^0.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^6.0.3"
   }
 }
